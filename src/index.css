@@ -21,3 +21,15 @@
     color: white;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
+/* Desktop ma matrai hover logic kaam garchha (992px bhanda mathi) */
+@media (min-width: 992px) {
+  .nav-item.dropdown:hover .dropdown-menu {
+    display: block;
+    margin-top: 0; /* Smoothly dekhun ko lagi gap hataune */
+  }
+}
+
+/* Dropdown menu smoothly aayeko dekhuna */
+.dropdown-menu {
+  transition: all 0.3s ease-in-out;
+}

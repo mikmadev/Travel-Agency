@@ -14,6 +14,8 @@ import Maratika from './Pages/Maratika'
 import Muktinath from './Pages/Muktinath'
 import Reviews from './Pages/Review'
 import Contact from './Pages/Contact'
+import Gtkh from './Pages/Gtkh'
+import Abcpht from './Pages/Abcpht'
 
 function App() {
   return (
@@ -32,6 +34,8 @@ function App() {
         <Route path="/Muktinath" element={<Muktinath />} />
         <Route path="/review" element={<Reviews />} />
         <Route path="/Contact" element={<Contact />} />
+        <Route path="/gtkh" element={<Gtkh />} />
+        <Route path="/Abcpht" element={<Abcpht />} />
       </Routes>
       <Footer />
     </>

@@ -2,6 +2,7 @@ import React from 'react';
 import { FaInstagram } from "react-icons/fa";
 import { FaFacebook } from "react-icons/fa";
 import { FaTwitter } from "react-icons/fa";
+import { Link } from 'react-router-dom';
 function Footer() {
   return (
     <footer className="bg-dark text-white pt-5 pb-3 mt-5">
@@ -21,9 +22,9 @@ function Footer() {
           <div className="col-md-4 mb-4">
             <h5 className="fw-bold mb-3">Quick Links</h5>
             <ul className="list-unstyled">
-              <li className="mb-2"><a href="#" className="text-secondary text-decoration-none">Home</a></li>
-              <li className="mb-2"><a href="#" className="text-secondary text-decoration-none">About Us</a></li>
-              <li className="mb-2"><a href="#" className="text-secondary text-decoration-none">Contact Us</a></li>
+              <li className="mb-2"><Link to="/" className="text-secondary text-decoration-none">Home</Link></li>
+              <li className="mb-2"><Link to="/about" className="text-secondary text-decoration-none">About Us</Link></li>
+              <li className="mb-2"><Link to="/Contact" className="text-secondary text-decoration-none">Contact Us</Link></li>
             </ul>
           </div>
 
